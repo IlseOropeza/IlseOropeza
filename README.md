@@ -5,7 +5,7 @@ Estudiante de Ingeniería en Tecnologías de la Información y Comunicaciones (T
 ---
 
 ### Sobre mí
-- Actualmente realizando mi estadía profesional en el **Aeropuerto Internacional Felipe Ángeles (AIFA)** como auxiliar de TI en la Dirección de Planeación Estratégica.
+- Actualmente realizando mi estadía profesional en el **Aeropuerto Internacional Felipe Ángeles (AIFA)** como apoyo en TI en la Dirección de Planeación Estratégica.
 - Interesada en arquitecturas limpias, bases de datos normalizadas (3FN / 4FN) y desarrollo de sistemas de gestión interna.
 - Certificación en **Python** por Santander.
 
