@@ -11,7 +11,7 @@ Estudiante de Ingeniería en Tecnologías de la Información y Comunicaciones (T
 ---
 
 ### Experiencia
-- **Educación Dual (TI, Soporte y Redes)** — *UPVM / Área vinculada* | Ago 2026 – Ago 2026
+- **Educación Dual (TI, Soporte y Redes)** — *UPVM / Área vinculada* | Enero 2026 – Septiembre 2026
   - Mantenimiento preventivo y correctivo a equipos de cómputo, diagnóstico de fallas en red, instalación/configuración de software y organización de sites e infraestructura.
 - **Auxiliar de TI (Estadía profesional)** — *Aeropuerto Internacional Felipe Ángeles (AIFA) — Dirección de Planeación Estratégica* | Oct 2026 – Feb 2027
   - Desarrollo del *Sistema de Seguimiento de la Dirección de Planeación Estratégica* en PHP, Laravel y MySQL con control de acceso basado en roles, registro de auditoría y depuración de registros.
