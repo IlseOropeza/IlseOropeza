@@ -11,11 +11,11 @@ Estudiante de Ingeniería en Tecnologías de la Información y Comunicaciones (T
 ---
 
 ### Certificaciones (Cisco Networking Academy · Infotec)
-- **Examen de la Carrera Profesional de Técnico en Redes** (23 Dic 2026) — ID: `d000133f-dd66-40fb-87c0-9b97397eb6c9` — [PDF](certificados/Network_Technician_Career_Path_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_d000133f-dd66-40fb-87c0-9b97397eb6c9.pdf)
-- **Soporte y Seguridad de red** (03 Dic 2026) — ID: `8c66de62-9d8d-452d-b1ac-96dcb33a6055` — [PDF](certificados/Network_Support_and_Security_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_8c66de62-9d8d-452d-b1ac-96dcb33a6055.pdf)
-- **Direccionamiento de red y solución de problemas básicos** (20 Nov 2026) — ID: `981c8b69-021e-47bf-a686-251a8ffbf169` — [PDF](certificados/Network_Addressing_and_Basic_Troubleshooting_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_981c8b69-021e-47bf-a686-251a8ffbf169.pdf)
-- **Dispositivos de Red y Configuración Inicial** (17 Nov 2026) — ID: `d59847dc-3fae-4a55-9532-123963aa6e8b` — [PDF](certificados/Networking_Devices_and_Initial_Configuration_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_d59847dc-3fae-4a55-9532-123963aa6e8b.pdf)
-- **Conceptos básicos de redes** (11 Nov 2026) — ID: `ad6a2da2-8ea9-4a61-a26d-dadbb6f20d15` — [PDF](certificados/Networking_Basics_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_ad6a2da2-8ea9-4a61-a26d-dadbb6f20d15%20(1).pdf)
+- **Examen de la Carrera Profesional de Técnico en Redes** (23 Dic 2026) — ID: `d000133f-dd66-40fb-87c0-9b97397eb6c9` — [PDF](Certificados/Network_Technician_Career_Path_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_d000133f-dd66-40fb-87c0-9b97397eb6c9.pdf)
+- **Soporte y Seguridad de red** (03 Dic 2026) — ID: `8c66de62-9d8d-452d-b1ac-96dcb33a6055` — [PDF](Certificados/Network_Support_and_Security_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_8c66de62-9d8d-452d-b1ac-96dcb33a6055.pdf)
+- **Direccionamiento de red y solución de problemas básicos** (20 Nov 2026) — ID: `981c8b69-021e-47bf-a686-251a8ffbf169` — [PDF](Certificados/Network_Addressing_and_Basic_Troubleshooting_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_981c8b69-021e-47bf-a686-251a8ffbf169.pdf)
+- **Dispositivos de Red y Configuración Inicial** (17 Nov 2026) — ID: `d59847dc-3fae-4a55-9532-123963aa6e8b` — [PDF](Certificados/Networking_Devices_and_Initial_Configuration_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_d59847dc-3fae-4a55-9532-123963aa6e8b.pdf)
+- **Conceptos básicos de redes** (11 Nov 2026) — ID: `ad6a2da2-8ea9-4a61-a26d-dadbb6f20d15` — [PDF](Certificados/Networking_Basics_certificate_ilse-oropeza-rodriguez-upvm-edu-mx_ad6a2da2-8ea9-4a61-a26d-dadbb6f20d15.pdf)
 ---
 
 ### Experiencia
